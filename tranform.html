@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Bat</title>
+    <style>
+        .field:hover .bat{
+        transform:rotate(-60deg);
+        transform-origin: top right;
+        }
+        .field:hover .ball{
+            transform: translate(500px,-300px);
+        }
+        .field{
+            border: 1px solid black;
+            height:280px;
+        }
+        .bat{
+            position:relative;
+            top:40px;
+            transition: transform 0.1s;
+        }
+        .ball{
+            width:50px;
+            height:50px;
+            background-color: black;
+            border:1px solid blue;
+            border-radius: 50%;
+            position:relative;
+            left:300px;
+            transition: transform 1s ease-out 0.2s;
+        }
+    </style>
+</head>
+<body>
+    <div class="field">
+        <img class="bat" src="./images/cricketbat.jfif" alt="">
+        <div class="ball"></div>
+    </div>
+</body>
+</html>
